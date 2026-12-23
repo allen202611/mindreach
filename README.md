@@ -2,6 +2,8 @@
 
 **Give a computer back to someone who can no longer use their hands.**
 
+And for the models: **Mindreach gives an agent a pair of hands.**
+
 I have spent enough time around people whose bodies stopped cooperating — a stroke, a spinal injury, a hand that shakes, eyes that can no longer read a normal screen — to know one thing: the computer is not a luxury for them. It is their connection to family, to work, to the world. And when the hands stop working, that connection is taken away overnight, while everything on the desk stays exactly where it was.
 
 Mindreach exists for that moment. You say one sentence, and it clicks, types, scrolls and opens windows for you — locally, on your own machine. No account. No cloud upload. No subscription. Nothing to prove, nothing to pay, nobody watching.

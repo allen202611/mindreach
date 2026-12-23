@@ -1,6 +1,6 @@
 # Hook Mindreach up to your agent（把巧手接给模型当手和眼）
 
-Mindreach is an **execution layer** for Windows: it reads the screen structure, clicks by meaning, types, keys, scrolls, and keeps an auditable trace. The brain stays outside — any model or agent can drive it.
+Mindreach gives an agent **a pair of hands**（给 Agent 装一双巧手）: an **execution layer** for Windows that it reads the screen structure, clicks by meaning, types, keys, scrolls, and keeps an auditable trace. The brain stays outside — any model or agent can drive it.
 
 巧手是执行层：看懂屏幕 + 动手 + 留证据；不做业务判断，大脑由外部模型负责。
 
