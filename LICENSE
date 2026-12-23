@@ -1,0 +1,36 @@
+Mindreach — repository license
+==============================
+
+Copyright (c) 2026 allen202611
+
+This repository (allen202611/mindreach) holds documentation, integration
+notes, the privacy notice and release metadata only. No source code lives here.
+
+1. Source code
+   The implementation, SKILL.md, CLI and MCP layer live in
+   allen202611/mindreach-core and are licensed under the Apache License 2.0.
+   You may use, modify and redistribute them under the terms of that license
+   (see LICENSE and NOTICE in that repository).
+
+2. Documentation and assets in this repository
+   You may quote or repost excerpts with a link back to this repository.
+   Reposting whole documents, publishing translations as your own work, or
+   using them in paid training material requires prior written permission.
+
+3. Official builds (the installers attached to Releases)
+   Free for personal and non-commercial use, including installation by family
+   members or caregivers on their own devices.
+   Deployment inside an organization, bundling with hardware or services, or
+   any paid distribution requires prior written permission.
+   This does not restrict building your own from mindreach-core under
+   Apache-2.0.
+
+4. Names and marks
+   "Mindreach", "巧手" and the octopus mark are trademarks and are not granted
+   by this license or by Apache-2.0. See TRADEMARK.md in mindreach-core.
+
+5. No warranty
+   The software and the documents are provided "AS IS", without warranty of
+   any kind, express or implied.
+
+Contact: 13069937@qq.com
