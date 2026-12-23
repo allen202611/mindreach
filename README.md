@@ -54,7 +54,7 @@ The project stays free. If you want to keep it alive, [支持开发者 on 爱发
 
 ## License
 
-Free to use for personal and non-commercial purposes. Redistribution, rebranding and commercial resale require permission — see `LICENSE` (to be published with the first public release).
+Free for personal use. Source code is Apache-2.0 in [mindreach-core](https://github.com/allen202611/mindreach-core); documentation, assets and official builds are covered by [LICENSE](LICENSE).
 
 ---
 
