@@ -58,6 +58,12 @@ Free to use for personal and non-commercial purposes. Redistribution, rebranding
 
 ---
 
+## 配套：PwmVault 密码保险柜
+
+Mindreach 让 Agent 有了手，[**PwmVault**](https://github.com/allen202611/pwmvault) 让它有钥匙。
+
+需要登录的站点，密码始终留在本地加密库里；Mindreach 拿到的只是一张**一次性票据**——哪个身份、填到哪个窗口、60 秒内、只能用一次，票据里没有一个字符的密码。
+PwmVault 自己往目标窗口填一次，Mindreach 接着干活，两端独立安装、独立运行，任一方不存在都不影响另一方。
 ## Use it from an agent
 
 MCP / CLI / Skill —— see **[integration.md](integration.md)** for the config, the six MCP tools, the safety modes and the error codes.
