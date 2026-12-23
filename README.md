@@ -53,3 +53,12 @@ The project stays free. If you want to keep it alive, [支持开发者 on 爱发
 ## License
 
 Free to use for personal and non-commercial purposes. Redistribution, rebranding and commercial resale require permission — see `LICENSE` (to be published with the first public release).
+
+---
+
+## Use it from an agent
+
+MCP / CLI / Skill —— see **[integration.md](integration.md)** for the config, the six MCP tools, the safety modes and the error codes.
+
+The skill file itself lives in the open-source repo: [SKILL.md](https://github.com/allen202611/mindreach-core/blob/main/SKILL.md).
+
