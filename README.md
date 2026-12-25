@@ -23,7 +23,7 @@ It was built for people who can't use a mouse every day, and it is free because 
 
 Windows 10/11 · x64 · installers are published under [Releases](../../releases).
 
-- **Full version (recommended)** — `Mindreach-Qiaoshou-Setup-0.17.0.exe` — desktop automation, tray guard, scheduler, background service.
+- **Full version (recommended)** — `Mindreach-Qiaoshou-Setup-0.19.3.exe` — desktop automation, tray guard, scheduler, background service.
 - **Store (Lite) version** — Microsoft Store build, sandboxed, no admin rights, no background service. Search for *巧手 Mindreach* in the Store.
 
 Check the `.sha256` file next to each installer before running it.
