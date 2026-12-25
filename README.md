@@ -27,6 +27,11 @@ Windows 10/11 · x64 · installers are published under [Releases](../../releases
 - **Store (Lite) version** — Microsoft Store build, sandboxed, no admin rights, no background service. Search for *巧手 Mindreach* in the Store.
 
 Check the `.sha256` file next to each installer before running it.
+**If the GitHub download stalls (common from mainland China):** direct fetches of release assets frequently reset mid-transfer (measured here: `curl 55 Connection reset` / 443 timeouts). It is the route, not the file — prefix the asset URL with a mirror. Measured working, 42 MB in 18 s:
+
+`https://ghfast.top/https://github.com/allen202611/mindreach/releases/download/v0.19.3/Mindreach-Qiaoshou-Setup-0.19.3.exe`
+
+Backup mirror: 蓝奏云 `https://wwbkz.lanzout.com/iIqkX4kqfxuj` （提取码 `8bc2`）.
 
 ## Privacy
 
