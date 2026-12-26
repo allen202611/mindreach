@@ -1,23 +1,37 @@
 # Mindreach · 巧手
 
-**Give a computer back to someone who can no longer use their hands.**
+**给 Agent 装一双巧手 —— 让你的 AI 真的会操作 Windows。**
 
-And for the models: **Mindreach gives an agent a pair of hands.**
+你说一句话，它就在你的电脑上把活干完：认得按钮、填得了表、跑得完整套流程。
 
-I have spent enough time around people whose bodies stopped cooperating — a stroke, a spinal injury, a hand that shakes, eyes that can no longer read a normal screen — to know one thing: the computer is not a luxury for them. It is their connection to family, to work, to the world. And when the hands stop working, that connection is taken away overnight, while everything on the desk stays exactly where it was.
+**Give your agent real hands on Windows.** Say one sentence and it finds the right button, fills the form, and finishes the whole job — on your own machine. One-time purchase, runs as often as you like, screen data never leaves your PC, and it works with legacy apps that have no API.
 
-Mindreach exists for that moment. You say one sentence, and it clicks, types, scrolls and opens windows for you — locally, on your own machine. No account. No cloud upload. No subscription. Nothing to prove, nothing to pay, nobody watching.
+## 它能做什么
 
-It was built for people who can't use a mouse every day, and it is free because the people who need it are already carrying enough.
+- **认得按钮，不靠坐标** —— 窗口挪了、分辨率变了、换了主题皮肤，照样点得准。
+- **会动手** —— 点按、双击、右键、输中文、快捷键、滚动、拖拽、切窗口、导出文件。
+- **干完整流程** —— 打开软件 → 登录 → 填表 → 导出，一串动作一次跑完，中途断了还能接着跑。
+- **老软件也能用** —— 没有接口的 OA、ERP、政务客户端、财务软件、微信 / QQ，一样能自动化。
+- **一次买断** —— 用一遍和用一万遍一个价，跑多少次都不再额外花钱；个人与非商业永久免费。
+- **屏幕不出门** —— 画面与内容只留在本机，不上传云端。
+- **敢交给它跑整夜** —— 四档安全模式、随时接手、全程留痕可回溯。
+- **谁在用** —— 文员运营、老板算账、行动不便的人，动动嘴就把电脑上的活干完。
 
 ## What it does
 
-- **Say it once** — voice commands drive real clicks, typing, window switching and file operations, not a toy macro.
-- **Works with what you already have** — plain Windows 10/11, no special hardware, no driver install.
-- **Local first** — speech and screen understanding stay on the device; nothing leaves it unless you ask.
-- **Low-vision friendly** — high-contrast themes, large text, screen-reader narration, keyboard-only paths.
-- **Recoverable** — every action is logged and reversible; a single hotkey stops everything.
-- **Honest about limits** — it is not magic; it fails out loud instead of pretending it worked.
+- Finds the right control by meaning, not by pixel — it still clicks correctly after a window moves, a resolution changes or a theme is swapped.
+- Clicks, types (including Chinese), fires shortcuts, scrolls, drags, switches windows and exports files.
+- Runs a whole workflow end to end — open, sign in, fill the form, export — and picks up where it stopped if interrupted.
+- Works with apps that have no API: legacy OA, ERP, government clients, accounting software, WeChat / QQ.
+- One-time purchase: run it once or ten thousand times, the price is the same. Free for personal and non-commercial use.
+- Screen contents stay on your machine; nothing is uploaded.
+- Four safety modes, instant takeover, full audit trail — safe enough to leave running overnight.
+
+## 谁适合用
+
+- **文员、运营** —— 每天重复的填表、导数据、搬窗口，交给它跑。
+- **老板、小团队** —— 不用给每个老系统都买接口，一次买断就把活干完。
+- **行动不便的人** —— 动动嘴就能操作电脑，不用一下一下点鼠标。
 
 ## Download
 
@@ -55,7 +69,7 @@ Look for issues labelled `good first issue` and `help wanted`. If you are not su
 
 ## Sponsors
 
-The project stays free. If you want to keep it alive, [支持开发者 on 爱发电](https://afdian.com/a/lei13069937) — monthly tiers start at ¥5, one-off tips are pinned on top. Every backer gets a name on the in-app honour wall; tier colours and titles are described in the sponsor page.
+The project stays free for personal use. If you want to keep it alive, [支持开发者 on 爱发电](https://afdian.com/a/lei13069937) — monthly tiers start at ¥5, one-off tips are pinned on top. Every backer gets a name on the in-app honour wall; tier colours and titles are described in the sponsor page.
 
 ## License
 
@@ -69,9 +83,9 @@ Mindreach 让 Agent 有了手，[**PwmVault**](https://allen202611.github.io/pwm
 
 需要登录的站点，密码始终留在本地加密库里；Mindreach 拿到的只是一张**一次性票据**——哪个身份、填到哪个窗口、60 秒内、只能用一次，票据里没有一个字符的密码。
 PwmVault 自己往目标窗口填一次，Mindreach 接着干活，两端独立安装、独立运行，任一方不存在都不影响另一方。
+
 ## Use it from an agent
 
 MCP / CLI / Skill —— see **[integration.md](integration.md)** for the config, the six MCP tools, the safety modes and the error codes.
 
 The skill file itself lives in the open-source repo: [SKILL.md](https://github.com/allen202611/mindreach-core/blob/main/SKILL.md).
-
